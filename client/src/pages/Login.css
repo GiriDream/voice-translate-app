@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background:
+    radial-gradient(ellipse at 30% 30%, rgba(120, 40, 200, 0.2) 0%, transparent 50%),
+    radial-gradient(ellipse at 70% 70%, rgba(40, 100, 255, 0.15) 0%, transparent 50%),
+    #050510;
+  padding: 20px;
+}
+
+.login-box {
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 40px 28px;
+  border-radius: 28px;
+  text-align: center;
+  width: 100%;
+  max-width: 360px;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.login-box::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+}
+
+.login-box h1 {
+  font-size: 26px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #c084fc, #818cf8, #38bdf8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 6px;
+  letter-spacing: -0.5px;
+}
+
+.login-box h3 {
+  color: rgba(255,255,255,0.3);
+  font-size: 13px;
+  margin-bottom: 30px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+.login-box input,
+.login-box select {
+  width: 100%;
+  padding: 13px 16px;
+  margin: 7px 0;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  font-size: 15px;
+  font-family: 'Outfit', sans-serif;
+  color: white;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.login-box input::placeholder { color: rgba(255,255,255,0.2); }
+
+.login-box input:focus,
+.login-box select:focus {
+  border-color: rgba(124, 58, 237, 0.5);
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.1);
+}
+
+.login-box select option {
+  background: #1a1035;
+  color: white;
+}
+
+.lang-hint {
+  font-size: 11px;
+  color: rgba(255,255,255,0.2);
+  margin: 6px 0 4px;
+  letter-spacing: 0.3px;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #7c3aed, #3b82f6);
+  color: white;
+  border: none;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: 'Outfit', sans-serif;
+  cursor: pointer;
+  margin-top: 18px;
+  transition: opacity 0.2s, transform 0.2s;
+  letter-spacing: 0.3px;
+  box-shadow: 0 4px 20px rgba(124, 58, 237, 0.3);
+}
+
+.login-box button:active {
+  opacity: 0.85;
+  transform: scale(0.98);
+}
